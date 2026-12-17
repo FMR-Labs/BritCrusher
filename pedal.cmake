@@ -8,7 +8,6 @@ list(APPEND PEDAL_SOURCES
   ${CMAKE_CURRENT_LIST_DIR}/BritCrusherGUI.cpp
   ${_FMR}/FMR_Lib/FMR_Neural.cpp
   ${_FMR}/FMR_Lib/FMR_DSP_float.cpp
-  #${_FMR}/FMR_Lib/FMR_Filter.cpp
   ${_FMR}/FMR_NeuralDrive/FMR_BritCrusher.cpp)
   
 if(MSVC)

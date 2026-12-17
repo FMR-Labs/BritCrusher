@@ -53,7 +53,6 @@ void BritCrusherGUI::Build(iplug::igraphics::IGraphics* pGraphics, float x, floa
 
 	pGraphics->AttachControl(new IBKnobControl(gainKnob, knobBitmap, slot + BtCr_kGain));
 	pGraphics->AttachControl(new IBKnobControl(typeSwitch, switchBitmap, slot + BtCr_kType));
-//	if( displayLed )	pGraphics->AttachControl(new iplug::igraphics::ILEDControl(volumeLed, LedVerte), slot + BtCr_kCtrlOutputLED + kNumStartLED);
 	pGraphics->AttachControl(new IBKnobControl(volumeKnob, knobBitmap, slot + BtCr_kVolume));
 
 	if( displayLed )	pGraphics->AttachControl(new iplug::igraphics::ILEDControl(inputLed, LedVerte), slot + BtCr_kCtrlInputLED + kNumStartLED);

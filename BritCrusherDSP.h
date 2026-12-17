@@ -3,7 +3,6 @@
 #include "IPlug_include_in_plug_hdr.h"
 
 #include "../FMR_Library/FMR_Lib/FMR_DSP_float.h"
-//#include "../FMR_Library/FMR_Lib/FMR_Filter.h"
 #include "../FMR_Library/FMR_Pedal/IPedal.h"
 
 #include "../FMR_Library/FMR_Pedal/PedalConst.h"
@@ -27,7 +26,6 @@ enum BtCr_EParams
 enum BtCr_EControlTags
 {
   BtCr_kCtrlInputLED = 0,
-  BtCr_kCtrlOutputLED,
   BtCr_kCtrlLED,
   BtCr_kNumLeds
 };
@@ -45,7 +43,7 @@ public:
     float middle = 0.5f;
 
     float gain = 0.3f;
-    float type = 0.0f;
+    int type = 0;
     float volume = 0.5f;
 
     int footSw = 1;

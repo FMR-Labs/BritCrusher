@@ -1,7 +1,7 @@
 #define PLUG_NAME "Brit Crusher"
 #define PLUG_MFR "FMR-Labs"
-#define PLUG_VERSION_HEX 0x00010000
-#define PLUG_VERSION_STR "1.0.0"
+#define PLUG_VERSION_HEX 0x00010001
+#define PLUG_VERSION_STR "1.0.1"
 #define PLUG_UNIQUE_ID 'BrCr'
 #define PLUG_MFR_ID 'FMRL'
 #define PLUG_URL_STR "https://github.com/FMR-Labs"
@@ -38,6 +38,11 @@
 #define AUV2_VIEW_CLASS_STR "BritCrusher_View"
 
 #define VST3_SUBCATEGORY "Fx|Distortion"
+
+#define CLAP_MANUAL_URL "https://github.com/FMR-Labs/BritCrusher"
+#define CLAP_SUPPORT_URL "https://github.com/FMR-Labs/BritCrusher"
+#define CLAP_DESCRIPTION "The Brit sound in a 3 channels guitar overdrive pedal"
+#define CLAP_FEATURES "audio-effect", "distortion", "mono", "stereo", "equalizer"
 
 #define APP_NUM_CHANNELS 2
 #define APP_N_VECTOR_WAIT 0

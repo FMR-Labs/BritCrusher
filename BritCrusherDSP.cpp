@@ -13,11 +13,10 @@ using iplug::sample;
 
 namespace
 {
-  // Ordre = EParams du VST3 autonome (hors footswitch). Noms stables : ne jamais les renommer.
+  // Ordre = EParams du VST3 autonome. Noms stables : ne jamais les renommer.
   constexpr const char* kParamNames[] = { "bass", "middle", "treble", "gain", "type", "volume", "footsw"};
 
   // Valeurs initiales de BritCrusher.cpp, normalisées 0..1.
-  // valeurs redondantes avec Parameters dans BritCrusherDPS.h ! Est-ce que l'on peut se passer de l'un ou de l'autres ?
   constexpr float kParamDefaults[] = { 0.5f, 0.5f, 0.5f, 0.3f, 0.0f, 0.5f, 1 };
 
   inline float Clamp01(float val) { return std::clamp(val, 0.0f, 1.0f); }
@@ -156,17 +155,16 @@ void BritCrusherDSP::levelColorLed(int led, float level, float fullScale, float 
 void BritCrusherDSP::ProcessEngine(sample** inputs, sample** outputs, int nFrames, int nChans, const Parameters& params)
 {
   float inputPeak = 0.0f;
-  float outputPeak = 0.0f;
 
   mDrive->Request(params.type);
 
   for (int s = 0; s < nFrames; s++)
   {
-	currentBass = Filter1st(&filterBass, params.bass);
+	currentBass   = Filter1st(&filterBass,   params.bass);
 	currentMiddle = Filter1st(&filterMiddle, params.middle);
 	currentTreble = Filter1st(&filterTreble, params.treble);
 
-	currentGain = Filter1st(&filterGain, params.gain);
+	currentGain   = Filter1st(&filterGain,   params.gain);
 	currentVolume = Filter1st(&filterVolume, params.volume);
 
 	mDrive->Tick();
@@ -181,19 +179,13 @@ void BritCrusherDSP::ProcessEngine(sample** inputs, sample** outputs, int nFrame
         inputPeak = std::max(inputPeak, std::fabs(input));
 	    levelColorLed(BtCr_kCtrlInputLED, inputPeak, 4.5f, moins9dB, moins3dB);
 
-		const float output = currentVolume * mDrive->Process(c, (float)std::clamp(input, -4.5f, 4.5f), currentGain);
-	    
-        outputPeak = std::max(outputPeak, std::fabs(output));
-	    levelColorLed(BtCr_kCtrlOutputLED, outputPeak, 2.0f, moins9dB, moins3dB);
-
-	  	outputs[c][s] = output;
+	  	outputs[c][s] = currentVolume * mDrive->Process(c, (float)std::clamp(input, -4.5f, 4.5f), currentGain);
 	  }
       else
       {
         outputs[c][s] = inputs[c][s];
         SetLed(BtCr_kCtrlLED, LedRouge, 0.0f, 0);
         SetLed(BtCr_kCtrlInputLED, LedVerte, 0.0f, 0);
-        SetLed(BtCr_kCtrlOutputLED, LedVerte, 0.0f, 0);
       }
     }
   }

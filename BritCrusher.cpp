@@ -10,11 +10,10 @@
 
 #include <algorithm>
 
-// utiliser struct Parameters et BritCrusherDSP::SetParam pour ne pas dupliquer les infos ?
 BritCrusher::BritCrusher(const InstanceInfo& info) : iplug::Plugin(info, MakeConfig(BtCr_kNumParams, kNumPresets))
 {
   GetParam(BtCr_kBass)->InitDouble("Bass", 0.5, 0.001, 0.999, 0.001);
-  GetParam(BtCr_kMiddle)->InitDouble("Treble", 0.5, 0.001, 0.999, 0.001);
+  GetParam(BtCr_kMiddle)->InitDouble("Middle", 0.5, 0.001, 0.999, 0.001);
   GetParam(BtCr_kTreble)->InitDouble("Treble", 0.5, 0.001, 0.999, 0.001);
 
   GetParam(BtCr_kGain)->InitDouble("Gain", 0.3, 0.1, 0.999, 0.001);
