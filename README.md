@@ -41,7 +41,7 @@ Distributed as a free **Windows and macOS** plugin, in **VST3** and **CLAP** for
 ```
 Host (any fs, 1-2 ch)
  → [fs ≠ 48 kHz] resampling → 48 kHz
- → neural model (driven by Gain and channel)
+ → neural model (driven by Gain and Channel)
  → Bass / Middle / Treble
  → Volume
  → [fs ≠ 48 kHz] resampling → host fs
@@ -51,11 +51,11 @@ Host (any fs, 1-2 ch)
 
 | Indicator | Measured | Green | Orange | Red |
 |---|---|---|---|---|
-| Input LED | Level after PreGain | below -9 dB | below -3 dB | above |
+| Input LED | Input level | below -9 dB | below -3 dB | above |
 
 Input LED thresholds are relative to a 4.5 full scale.
 
-## Installation (Windows)
+## Installation
 
 > Binaries will be published on the **[Releases](../../releases)** page. Until then, there is nothing to download.
 
