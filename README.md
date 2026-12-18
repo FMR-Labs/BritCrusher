@@ -55,30 +55,6 @@ Host (any fs, 1-2 ch)
 
 Input LED thresholds are relative to a 4.5 full scale.
 
-## Installation
-
-> Binaries will be published on the **[Releases](../../releases)** page. Until then, there is nothing to download.
-
-Download the latest `.zip` for your system from the **[Releases](../../releases)** page. It contains the plugins (`.vst3` and `.clap`) and a `README_FMR_BritCrusher.txt` (installation, license, third-party notices).
-
-**Windows**
-1. Extract the `.vst3` and `.clap` files.
-2. Copy `NeuralPreamp.vst3` into your VST3 folder (usually `C:\Program Files\Common Files\VST3`).
-3. Copy `NeuralPreamp.clap` into your CLAP folder (usually `C:\Program Files\Common Files\CLAP`).
-4. Rescan plugins in your DAW.
-
-**macOS** (Apple Silicon and Intel, macOS 13+, untested)
-1. Extract `NeuralPreamp.vst3` and `NeuralPreamp.clap`.
-2. Copy `NeuralPreamp.vst3` into `/Library/Audio/Plug-Ins/VST3/`.
-3. Copy `NeuralPreamp.clap` into `/Library/Audio/Plug-Ins/CLAP/`.
-4. Rescan plugins in your DAW.
-
-The macOS plugins are only ad-hoc signed (no Apple Developer ID, not notarized), so Gatekeeper may block them. If it does, remove the quarantine flag:
-
-`xattr -dr com.apple.quarantine /Library/Audio/Plug-Ins/VST3/NeuralPreamp.vst3`
-
-`xattr -dr com.apple.quarantine /Library/Audio/Plug-Ins/CLAP/NeuralPreamp.clap`
-
 ## About this repository (source code notice)
 
 This repository contains the **iPlug2 wrapper and UI** of Brit Crusher: plugin class, parameters, UI layout, resources and CMake project.
