@@ -6,17 +6,17 @@
 	<array>
 		<dict>
 			<key>description</key>
-			<string>IPlugEffect</string>
+			<string>BritCrusher</string>
 			<key>factoryFunction</key>
-			<string>IPlugEffect_Factory</string>
+			<string>BritCrusher_Factory</string>
 			<key>manufacturer</key>
 			<string>Acme</string>
 			<key>name</key>
-			<string>AcmeInc: IPlugEffect</string>
+			<string>FMR Labs: BritCrusher</string>
 			<key>sandboxSafe</key>
 			<true/>
 			<key>subtype</key>
-			<string>Ipef</string>
+			<string>BrCr</string>
 			<key>type</key>
 			<string>aufx</string>
 			<key>version</key>
@@ -28,28 +28,28 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>English</string>
 	<key>CFBundleExecutable</key>
-	<string>IPlugEffect</string>
+	<string>BritCrusher</string>
 	<key>CFBundleGetInfoString</key>
-	<string>IPlugEffect v1.0.0 Copyright 2025 Acme Inc</string>
+	<string>BritCrusher v1.0.1 Copyright 2026 FMR Labs</string>
 	<key>CFBundleIdentifier</key>
-	<string>com.AcmeInc.audiounit.IPlugEffect</string>
+	<string>com.FMRLabs.audiounit.BritCrusher</string>
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>IPlugEffect</string>
+	<string>BritCrusher</string>
 	<key>CFBundlePackageType</key>
 	<string>BNDL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>1.0.0</string>
+	<string>1.0.1</string>
 	<key>CFBundleSignature</key>
-	<string>Ipef</string>
+	<string>BrCr</string>
 	<key>CFBundleVersion</key>
-	<string>1.0.0</string>
+	<string>1.0.1</string>
 	<key>CSResourcesFileMapped</key>
 	<true/>
 	<key>LSMinimumSystemVersion</key>
 	<string>10.13.0</string>
 	<key>NSPrincipalClass</key>
-	<string>IPlugEffect_View</string>
+	<string>BritCrusher_View</string>
 </dict>
 </plist>

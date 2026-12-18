@@ -28,7 +28,7 @@ include(${CMAKE_CURRENT_SOURCE_DIR}/pedal.cmake)
 # To include AUv3: FORMATS ALL_AUV3
 # To select specific formats: FORMATS APP VST3 AU
 iplug_add_plugin(${PROJECT_NAME}
-  FORMATS VST3 CLAP
+  FORMATS VST3 CLAP AU
   SOURCES
     BritCrusher.cpp
     ${PEDAL_SOURCES}
