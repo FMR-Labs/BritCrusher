@@ -18,7 +18,7 @@ BritCrusher::BritCrusher(const InstanceInfo& info) : iplug::Plugin(info, MakeCon
 
   GetParam(BtCr_kGain)->InitDouble("Gain", 0.3, 0.1, 0.999, 0.001);
   GetParam(BtCr_kType)->InitInt("Type", 0, 0, 2);
-  GetParam(BtCr_kVolume)->InitInt("Volume", 2048, 0, 4095);
+  GetParam(BtCr_kVolume)->InitInt("Volume", 3070, 0, 4095);
 
   GetParam(BtCr_kFootSw)->InitInt("Foot Switch", 1, 0, 1);
   

@@ -17,7 +17,7 @@ namespace
   constexpr const char* kParamNames[] = { "bass", "middle", "treble", "gain", "type", "volume", "footsw"};
 
   // Valeurs initiales de BritCrusher.cpp, normalisées 0..1.
-  constexpr float kParamDefaults[] = { 0.5f, 0.5f, 0.5f, 0.3f, 0.0f, 0.5f, 1 };
+  constexpr float kParamDefaults[] = { 0.5f, 0.5f, 0.5f, 0.3f, 0.0f, 0.75f, 1 };
 
   inline float Clamp01(float val) { return std::clamp(val, 0.0f, 1.0f); }
   inline int Steps(float val, int n) { return static_cast<int>(std::lround(Clamp01(val) * n)); }
@@ -175,7 +175,7 @@ void BritCrusherDSP::ProcessEngine(sample** inputs, sample** outputs, int nFrame
       if( params.footSw == 1 )
 	  {
         SetLed(BtCr_kCtrlLED, LedRouge, 1.0f, 0);
-	    const float input = inputs[c][s];
+	    const float input = static_cast<float>(inputs[c][s]);
         inputPeak = std::max(inputPeak, std::fabs(input));
 	    levelColorLed(BtCr_kCtrlInputLED, inputPeak, 4.5f, moins9dB, moins3dB);
 
