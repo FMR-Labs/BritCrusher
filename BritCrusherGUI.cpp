@@ -19,7 +19,7 @@ void BritCrusherGUI::Build(iplug::igraphics::IGraphics* pGraphics, float x, floa
 	const IBitmap footswBitmap = LOAD_BMP(FOOTSW_FN, kFootSw, 2);
 	const IBitmap boitierBitmap = LOAD_BMP(BOITIER_FN, kBoitier, 1);
 
-	const IBitmap fondBitmap = LOAD_BMP(BRITCRUSHER_FN, BritCrusher, 1);
+	const IBitmap fondBitmap = LOAD_BMP(BRITCRUSHER_FN, kBritCrusher, 1);
 	
 	auto at = [&](const IRECT& r) { return r.GetTranslated(x, y); };
 

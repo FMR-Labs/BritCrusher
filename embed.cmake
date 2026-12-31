@@ -4,7 +4,7 @@ foreach(pair
     "kSwitch|img/switch_metal_3positions_vertical_V2.png"
     "kFootSw|img/footsw.png"
     "kBoitier|img/Boitier2.png"
-    "kBritCrusher|img/BritCrusher.png"
+    "kBritCrusher|img/BritCrusher.png")
   string(REPLACE "|" ";" pair "${pair}")
   list(GET pair 0 sym)
   list(GET pair 1 file)
